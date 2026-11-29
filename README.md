@@ -125,8 +125,8 @@ const slayver = {
   ]
 };
 
-<h2 align="center">Discord Profile</h2>
+## Discord Profile 
 
 <p align="center">
-  <img src="https://statusbanner.com/banner/minimal-dark/860544794521239553.png" alt="Discord Status"/>
+  <img src="https://statusbanner.com/banner/minimal-dark/860544794521239553.png" width="500" alt="Discord Status"/>
 </p>
