@@ -124,3 +124,9 @@ const slayver = {
     'Performance Optimization'
   ]
 };
+
+<h2 align="center">Discord Profile</h2>
+
+<p align="center">
+  <img src="https://statusbanner.com/banner/minimal-dark/860544794521239553.png" alt="Discord Status"/>
+</p>
