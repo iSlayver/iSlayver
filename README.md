@@ -124,6 +124,7 @@ const slayver = {
     'Performance Optimization'
   ]
 };
+```
 
 ## Discord Profile 
 
